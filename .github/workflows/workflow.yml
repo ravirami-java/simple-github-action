@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
 
 jobs:
-  First Job:
+  First-Job:
     runs-on: ubuntu-latest
     steps:
       - name: First Job
         run: echo "This is first job in workflow file"
-  Second Job:
+  Second-Job:
     runs-on: ubuntu-latest
     steps:
       - name: Second Job
