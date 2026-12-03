@@ -1,0 +1,16 @@
+name: Workflow File
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  First Job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First Job
+        run: echo "This is first job in workflow file"
+  Second Job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Second Job
+        run: echo "This is second job in workflow file"
